@@ -1,0 +1,1 @@
+{"name":"Local: vector","url":"/media/mahee/New Volume1/You Tube Video Downloads/CPP Setup/vector.cpp","tests":[{"id":1753437896563,"input":"3\n2\n12 34\n4\n34 56 34 2\n3\n78 90 100","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/mahee/New Volume1/You Tube Video Downloads/CPP Setup/vector.cpp","group":"local","local":true}

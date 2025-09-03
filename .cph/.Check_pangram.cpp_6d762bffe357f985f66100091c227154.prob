@@ -1,0 +1,1 @@
+{"name":"Local: Check_pangram","url":"/media/mahee/New Volume/You Tube Video Downloads/CPP Setup/Check_pangram.cpp","tests":[{"id":1753722331895,"input":"thequickbrownfoxjumpsoverthelazydog","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/mahee/New Volume/You Tube Video Downloads/CPP Setup/Check_pangram.cpp","group":"local","local":true}

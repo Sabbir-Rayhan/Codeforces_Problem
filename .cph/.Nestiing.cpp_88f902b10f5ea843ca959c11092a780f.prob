@@ -1,0 +1,1 @@
+{"name":"Local: Nestiing","url":"/media/mahee/New Volume/You Tube Video Downloads/CPP Setup/Nestiing.cpp","tests":[{"id":1753610471401,"input":"3\na b 4\n1 2 3 4\ne t 5\n23 45 67 7 1\nc d 2\n12 34","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/mahee/New Volume/You Tube Video Downloads/CPP Setup/Nestiing.cpp","group":"local","local":true}
